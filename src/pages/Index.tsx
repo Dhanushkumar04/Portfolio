@@ -16,11 +16,11 @@ const Index = () => {
       <main>
         <Hero />
         <About />
+        <Skills />
         <Resume />
         <Projects />
-        <Skills />
         <Certifications />
-        <Internships/>
+        <Internships />
         <Profiles />
         <Contact />
       </main>

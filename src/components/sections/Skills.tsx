@@ -8,33 +8,61 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: 'Frontend & UI/UX',
+      title: 'Frontend Development & UI/UX',
       skills: [
-        { name: 'React', level: 90, icon: '⚛️' },
-        { name: 'UI/UX Design', level: 85, icon: '✨' },
+        { name: 'React.js', level: 90, icon: '⚛️' },
+        { name: 'JavaScript', level: 88, icon: '🟨' },
+        { name: 'TypeScript', level: 85, icon: '🔷' },
         { name: 'HTML5', level: 92, icon: '📄' },
         { name: 'CSS3', level: 90, icon: '🎨' },
-        { name: 'JavaScript', level: 88, icon: '🟨' },
+        { name: 'Tailwind CSS', level: 88, icon: '💨' },
+        { name: 'UI/UX Design', level: 85, icon: '✨' },
+        { name: 'Figma', level: 85, icon: '🖌️' },
       ],
     },
     {
-      title: 'Backend & Database',
+      title: 'Backend Development & Databases',
       skills: [
-        { name: 'Django', level: 87, icon: '🌐' },
-        { name: 'Node.js', level: 80, icon: '🟢' },
-        { name: 'MongoDB', level: 75, icon: '🍃' },
-        { name: 'MySQL', level: 83, icon: '🐬' },
-        { name: 'RESTful APIs', level: 78, icon: '🔗' },
-      ],
-    },
-    {
-      title: 'Data & Analytics',
-      skills: [
-        { name: 'Power BI', level: 88, icon: '📊' },
-        { name: 'Tableau', level: 85, icon: '📈' },
-        { name: 'Data Analytics', level: 85, icon: '🔍' },
-        { name: 'Machine Learning', level: 80, icon: '🤖' },
+        { name: 'Node.js', level: 85, icon: '🟢' },
+        { name: 'Express.js', level: 85, icon: '🚂' },
         { name: 'Python', level: 85, icon: '🐍' },
+        { name: 'FastAPI', level: 75, icon: '⚡' },
+        { name: 'PostgreSQL', level: 88, icon: '🐘' },
+        { name: 'MongoDB', level: 80, icon: '🍃' },
+        { name: 'MySQL', level: 83, icon: '🐬' },
+        { name: 'REST APIs', level: 85, icon: '🔗' },
+        { name: 'Supabase', level: 85, icon: '🔋' },
+        { name: 'SQLite', level: 80, icon: '🗄️' },
+      ],
+    },
+    {
+      title: 'Data Analytics & Business Intelligence',
+      skills: [
+        { name: 'Microsoft Excel', level: 90, icon: '📑' },
+        { name: 'SQL', level: 90, icon: '🗃️' },
+        { name: 'Power BI', level: 90, icon: '📊' },
+        { name: 'Python for Data Analysis', level: 88, icon: '🐍' },
+        { name: 'Tableau', level: 85, icon: '📈' },
+        { name: 'Looker Studio', level: 85, icon: '📉' },
+        { name: 'Pandas', level: 88, icon: '🐼' },
+        { name: 'NumPy', level: 85, icon: '🔢' },
+        { name: 'DAX', level: 85, icon: '🧮' },
+        { name: 'Data Modeling', level: 85, icon: '🏗️' },
+      ],
+    },
+    {
+      title: 'AI, Cloud & Development Tools',
+      skills: [
+        { name: 'Machine Learning', level: 80, icon: '🤖' },
+        { name: 'XGBoost', level: 80, icon: '🚀' },
+        { name: 'Random Forest', level: 80, icon: '🌲' },
+        { name: 'SHAP', level: 75, icon: '🔍' },
+        { name: 'AWS (EC2, S3, IAM)', level: 75, icon: '☁️' },
+        { name: 'Git & GitHub', level: 90, icon: '🐙' },
+        { name: 'Postman', level: 85, icon: '📮' },
+        { name: 'Vercel', level: 85, icon: '▲' },
+        { name: 'Render', level: 80, icon: '🌐' },
+        { name: 'AI-Assisted Development', level: 90, icon: '✨' },
       ],
     },
   ];
@@ -69,7 +97,7 @@ const Skills = () => {
           </motion.div>
 
           {/* Skills Grid with 3D Tilt Cards */}
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8">
             {skillCategories.map((category, categoryIndex) => (
               <motion.div
                 key={category.title}

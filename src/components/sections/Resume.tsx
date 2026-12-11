@@ -9,6 +9,49 @@ const Resume = () => {
 
   const experience = [
     {
+      title: 'Full Stack Development Intern',
+      company: 'NoviTech R&D Private Limited',
+      period: 'February 2026 – March 2026',
+      location: 'Coimbatore',
+      achievements: [
+        'Developed responsive React.js interfaces using reusable components and React Hooks.',
+        'Built Node.js and Express.js backend functionality and REST APIs.',
+        'Integrated MongoDB and worked with Git, GitHub, debugging, and AI-assisted development.',
+      ],
+    },
+    {
+      title: 'UI/UX Design Intern',
+      company: 'NoviTech R&D Private Limited',
+      period: 'October 2025 – November 2025',
+      location: 'Coimbatore',
+      achievements: [
+        'Created wireframes, high-fidelity prototypes, and reusable UI components using Figma and Adobe XD.',
+        'Designed interfaces across e-commerce, food, travel, and social media domains.',
+      ],
+    },
+    {
+      title: 'Data Analytics Intern',
+      company: 'NoviTech R&D Private Limited',
+      period: 'April 2026 – May 2026',
+      location: 'Coimbatore',
+      achievements: [
+        'Automated Python and SQL ETL workflows across 120,000+ relational records.',
+        'Developed Power BI and Tableau dashboards with DAX measures for departmental KPI tracking.',
+        'Developed regression and clustering models for analytical applications.',
+      ],
+    },
+    {
+      title: 'Power BI Trainee',
+      company: 'NoviTech R&D Private Limited',
+      period: 'November 2025 – December 2025',
+      location: 'Coimbatore',
+      achievements: [
+        'Developed automated reports and interactive Power BI dashboards.',
+        'Created DAX measures, calculated tables, drill-through filters, and slicers.',
+        'Supported recurring reporting and business intelligence workflows.',
+      ],
+    },
+    {
       title: 'Topi Vappa Biryani - Premium Restaurant Website',
       company: 'Client Project',
       period: '2026',
@@ -39,25 +82,6 @@ const Resume = () => {
         'Designed a sleek dark-themed SPA/MPA hybrid furniture storefront utilizing Tailwind CSS and Google Fonts to deliver a "quiet luxury" aesthetic.',
         'Configured a WebGL Three.js viewport featuring OrbitControls and OBJLoader for cycle-loading 3D models with normal and roughness map studio light reflections.',
         'Built a persistent client-side shopping cart system with localized storage, item quantity management, and tax/discount calculations.',
-      ],
-    },
-    {
-      title: 'Job Portal – Full-Stack Web Application',
-      company: 'Self Project',
-      period: '2026',
-      location: 'Remote',
-      achievements: [
-        'Built a full-stack job portal using React and Flask.',
-        'Implemented job search, application tracking, and user authentication.',
-      ],
-    },
-    {
-      title: 'Golf Charity Platform – Subscription-Based Web Application',
-      company: 'Self Project',
-      period: '2026',
-      location: 'Remote',
-      achievements: [
-        'Built a full-stack golf charity platform using Next.js 15, Supabase, and Stripe, featuring user authentication, subscription plans (monthly/yearly), a Stableford score tracker with PostgreSQL triggers, a charity contribution engine, and an admin panel with draw management and winner verification.'
       ],
     },
     {
@@ -98,26 +122,6 @@ const Resume = () => {
       ],
     },
     {
-      title: 'Salary Prediction Model',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Developed a Linear Regression model to predict salary based on experience.',
-        'Deployed the model with Flask API and tested via Postman.',
-      ],
-    },
-    {
-      title: 'Loan Risk Prediction',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Built a RandomForest model to predict loan approval chances.',
-        'Achieved 98% accuracy using financial and demographic data.',
-      ],
-    },
-    {
       title: 'Sentiment Classification (YouTube Comments)',
       company: 'Self Project',
       period: '2025',
@@ -128,26 +132,6 @@ const Resume = () => {
       ],
     },
     {
-      title: 'News Text Classification',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Built a Logistic Regression model with TF-IDF to classify news titles.',
-        'Improved accuracy by text preprocessing and feature engineering.',
-      ],
-    },
-    {
-      title: 'Customer Segmentation (K-Means)',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Applied K-Means clustering to segment customers into Low/High spenders.',
-        'Visualized clusters and provided marketing insights.',
-      ],
-    },
-    {
       title: 'Personality Prediction (ML + DL)',
       company: 'Self Project',
       period: '2025',
@@ -155,76 +139,6 @@ const Resume = () => {
       achievements: [
         'Used Deep Learning (MLP) with behavioral traits dataset of 600k+ entries.',
         'Classified users into Introvert, Ambivert, and Extrovert with reliable accuracy.',
-      ],
-    },
-    {
-      title: 'Credit Card Fraud Detection (Autoencoders)',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Trained autoencoder on normal transactions to detect fraud via anomaly detection.',
-        'Achieved 97% accuracy and high AUC-ROC despite class imbalance.',
-      ],
-    },
-    {
-      title: 'Time Series Forecasting (SARIMAX)',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Implemented SARIMAX with exogenous features to predict trends up to 2025.',
-        'Achieved very low error (1.59% relative RMSE).',
-      ],
-    },
-    {
-      title: 'YOLOv5 Hand Sign Detection Model',
-      company: 'Self Project',
-      period: '2024',
-      location: 'Remote',
-      achievements: [
-        'Trained YOLOv5 for real-time hand sign detection (Hello, Yes, Thanks).',
-        'Enabled live webcam detection with dataset preparation and evaluation.',
-      ],
-    },
-    {
-      title: 'E-Commerce Website Development',
-      company: 'Self Project',
-      period: '2024',
-      location: 'Remote',
-      achievements: [
-        'Built a full-featured e-commerce website using Django and MySQL.',
-        'Implemented user login, cart functionality, and favorites.',
-      ],
-    },
-    {
-      title: 'Movie Database App',
-      company: 'Self Project',
-      period: '2024',
-      location: 'Remote',
-      achievements: [
-        'Developed a React app with TMDB API to browse and search movies.',
-        'Implemented responsive UI with Bootstrap.',
-      ],
-    },
-    {
-      title: 'Bus Booking App',
-      company: 'Self Project',
-      period: '2025',
-      location: 'Remote',
-      achievements: [
-        'Built a responsive frontend app to book bus tickets.',
-        'Implemented smooth UI for selecting destinations and booking.',
-      ],
-    },
-    {
-      title: 'Bookshop Management System',
-      company: 'Self Project',
-      period: '2023',
-      location: 'Remote',
-      achievements: [
-        'Developed a web-based system using Django, HTML, and CSS.',
-        'Implemented CRUD operations for books and categories.',
       ],
     },
   ];
@@ -278,17 +192,30 @@ const Resume = () => {
               My professional journey and achievements
             </p>
 
-            {/* Glowing Download Button */}
-            <motion.a
-              href="/DhanushKumarS_CV.pdf"
-              download
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold bg-gradient-to-r from-portfolio-purple to-portfolio-cyan text-white hover:shadow-[0_0_30px_rgba(139,92,246,0.3)] hover:brightness-110 transition-all w-fit mx-auto border border-white/10"
-            >
-              <Download className="w-5 h-5 animate-bounce" />
-              <span>Download Resume</span>
-            </motion.a>
+            {/* Glowing Download Buttons */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <motion.a
+                href="/DhanushKumarS_FullStack_Resume.pdf"
+                download="DhanushKumarS_FullStack_Resume.pdf"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold bg-gradient-to-r from-portfolio-purple to-portfolio-cyan text-white hover:shadow-[0_0_30px_rgba(139,92,246,0.3)] hover:brightness-110 transition-all w-full sm:w-auto border border-white/10"
+              >
+                <Download className="w-5 h-5 animate-bounce" />
+                <span>Full-Stack Resume (PDF)</span>
+              </motion.a>
+
+              <motion.a
+                href="/DhanushKumarS_DataAnalytics_Resume.pdf"
+                download="DhanushKumarS_DataAnalytics_Resume.pdf"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold bg-white/5 hover:bg-white/10 text-white hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all w-full sm:w-auto border border-portfolio-cyan/40"
+              >
+                <Download className="w-5 h-5 animate-bounce" />
+                <span>Data Analytics Resume (PDF)</span>
+              </motion.a>
+            </div>
           </motion.div>
 
           {/* Experience Section */}

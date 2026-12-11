@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Code, Brain, Users, Server, LineChart, PenTool, BarChart } from 'lucide-react';
+import { Code, Brain, Cloud, PenTool, BarChart } from 'lucide-react';
 import TiltCard from '@/components/ui/TiltCard';
 import dhanushPhoto from './dhanush.png';
 
@@ -33,31 +33,31 @@ const About = () => {
       icon: Code,
       title: 'Full-Stack Web Development',
       description:
-        'Experienced in building scalable applications using Django, React, Node.js, and PostgreSQL. Developed platforms like Job Portals and Charity systems.',
+        'React.js, TypeScript, Node.js, Express.js, FastAPI, REST APIs, PostgreSQL, MongoDB, and Supabase. Building responsive applications, authentication systems, dashboards, and database-driven platforms.',
     },
     {
       icon: PenTool,
       title: 'UI/UX Design',
       description:
-        'Passionate about creating intuitive and engaging user experiences, designing mobile apps and web platforms using tools like Figma, as seen in my LearnHub project.',
+        'Figma, Adobe XD, wireframing, high-fidelity prototyping, responsive layouts, reusable UI components, and interactive user experiences for web and mobile platforms.',
     },
     {
       icon: BarChart,
-      title: 'Data Analytics & Power BI',
+      title: 'Data Analytics & Business Intelligence',
       description:
-        'Skilled in transforming raw data into actionable insights through interactive dashboards and visualizations using Power BI and Tableau for e-commerce and sales.',
+        'Advanced Excel, SQL, Python, Power BI, Tableau, Looker Studio, DAX, ETL, KPI tracking, MIS reporting, and interactive business intelligence dashboards.',
     },
     {
       icon: Brain,
-      title: 'Machine Learning & Deep Learning',
+      title: 'AI & Machine Learning',
       description:
-        'Developed predictive models and AI solutions including sentiment analysis, fraud detection, and explainable AI systems for healthcare.',
+        'Python, Scikit-learn, XGBoost, Random Forest, SHAP, predictive analytics, explainable AI, and intelligent applications with AI API integrations.',
     },
     {
-      icon: Users,
-      title: 'Teamwork & Leadership',
+      icon: Cloud,
+      title: 'Cloud, Deployment & Development',
       description:
-        'Strong collaboration, leadership, and problem-solving skills developed through hackathons, internships, and team-based development projects.',
+        'Git, GitHub, AWS EC2, S3, IAM, Vercel, Render, Postman, debugging, API testing, code reviews, and AI-assisted development workflows.',
     },
   ];
 
@@ -80,8 +80,11 @@ const About = () => {
             <h2 className="text-4xl md:text-6xl font-bold mb-6 text-gradient pb-2">
               About Me
             </h2>
-            <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              I'm a passionate technologist who loves turning ideas into impactful digital solutions. Having completed internships across full-stack development, UI/UX design, and data analytics, I've gained hands-on experience in building scalable web applications, designing intuitive user interfaces, and extracting meaningful insights using Power BI and machine learning. Whether it's crafting a responsive frontend, visualizing complex data, or training a deep learning model, I'm always eager to learn and create.
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-4">
+              I'm a Computer Science Engineering graduate and passionate technologist who enjoys transforming ideas into impactful digital solutions. With hands-on experience across full-stack development, UI/UX design, and data analytics, I specialize in building responsive web applications, designing intuitive interfaces, developing interactive dashboards, and creating intelligent data-driven solutions.
+            </p>
+            <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              From developing database-driven applications and integrating REST APIs to analyzing large datasets and building interactive Power BI dashboards, I enjoy exploring different areas of technology and solving real-world problems through continuous learning, creativity, and innovation.
             </p>
           </motion.div>
 
@@ -113,12 +116,21 @@ const About = () => {
                 </div>
               </TiltCard>
 
-              <div className="text-center md:text-left mt-8">
-                <h3 className="text-2xl font-bold mb-4 flex items-center justify-center md:justify-start gap-2">
+              <div className="text-center md:text-left mt-8 space-y-4">
+                <h3 className="text-2xl font-bold mb-2 flex items-center justify-center md:justify-start gap-2">
                   Hey there!
                 </h3>
                 <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
-                  I'm Dhanush, a freelance developer, designer, and analyst who turns complex ideas into smooth, high-performing digital products. Since graduating with a degree in Computer Science Engineering from Kumaraguru College of Technology, I’ve been partnering directly with clients to build immersive 3D websites, interactive data dashboards, and intelligent web applications. I love working at the intersection of clean code, intuitive design, and structured data, bringing a cohesive and thoughtful approach to every project I take on.
+                  I'm Dhanush, a freelance full-stack developer, UI/UX designer, and data analytics enthusiast based in Bengaluru, India.
+                </p>
+                <p className="text-muted-foreground leading-relaxed text-base">
+                  I graduated with a degree in Computer Science and Engineering from Kumaraguru College of Technology. Since then, I've been expanding my expertise through internships, freelance development, and hands-on projects across software development and data analytics.
+                </p>
+                <p className="text-muted-foreground leading-relaxed text-base">
+                  I've built full-stack applications using React, TypeScript, Node.js, Express.js, and PostgreSQL, designed interactive web and mobile experiences using Figma, and developed analytical solutions using Python, SQL, Power BI, Tableau, and Looker Studio.
+                </p>
+                <p className="text-muted-foreground leading-relaxed text-base">
+                  I'm particularly interested in combining clean code, thoughtful design, and data-driven thinking to create meaningful digital products that solve practical problems.
                 </p>
               </div>
             </motion.div>
@@ -153,31 +165,6 @@ const About = () => {
               })}
             </div>
           </div>
-
-          {/* Premium Glowing Stats Grid */}
-          <motion.div
-            variants={itemVariants}
-            className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-24"
-          >
-            {[
-              { number: '2+', label: 'Years Experience' },
-              { number: '12+', label: 'Projects Completed' },
-              { number: '7+', label: 'ML/DL Models Built' },
-              { number: '∞', label: 'Curiosity & Learning' },
-            ].map((stat) => (
-              <motion.div
-                key={stat.label}
-                variants={itemVariants}
-                className="relative px-6 py-8 rounded-2xl border border-white/5 bg-white/[0.02] backdrop-blur-xl text-center hover:border-white/10 hover:bg-white/[0.04] transition-all duration-300"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-portfolio-purple/5 to-portfolio-cyan/5 rounded-2xl pointer-events-none" />
-                <div className="text-3xl md:text-5xl font-black text-gradient mb-2 select-none">
-                  {stat.number}
-                </div>
-                <div className="text-xs md:text-sm font-semibold uppercase tracking-wider text-muted-foreground">{stat.label}</div>
-              </motion.div>
-            ))}
-          </motion.div>
         </motion.div>
       </div>
     </section>

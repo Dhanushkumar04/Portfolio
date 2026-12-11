@@ -82,7 +82,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-lg md:text-3xl font-medium mb-8 text-white/80 max-w-3xl mx-auto leading-relaxed uppercase tracking-wider bg-white/5 border border-white/5 py-3 px-6 rounded-2xl backdrop-blur-md shadow-md"
           >
-            Full Stack Developer | UI/UX Designer | Power BI & Data Analytics
+            Full Stack Developer | UI/UX Designer | Data Analyst
           </motion.h2>
 
           {/* Description */}
@@ -92,7 +92,7 @@ const Hero = () => {
             transition={{ duration: 1, delay: 0.5 }}
             className="text-base md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed"
           >
-            Crafting engaging user experiences, scalable web applications, and deriving actionable insights through data analytics and machine learning.
+            Building scalable web applications, designing intuitive digital experiences, and transforming complex data into meaningful business insights through analytics and machine learning.
           </motion.p>
 
           {/* CTA Buttons */}
